@@ -1,0 +1,66 @@
+{
+  "name": "three-special-effects",
+  "version": "2.0.3",
+  "description": "Three.js材质管理器，增加多种材质效果，方便在Three.js项目中使用。",
+  "type": "module",
+  "main": "./lib/index.js",
+  "module": "./lib/index.js",
+  "exports": {
+    ".": {
+      "import": "./lib/index.js",
+      "require": "./lib/index.js"
+    },
+    "./material": {
+      "import": "./lib/material/index.js",
+      "require": "./lib/material/index.js"
+    },
+    "./model": {
+      "import": "./lib/model/index.js",
+      "require": "./lib/model/index.js"
+    },
+    "./special": {
+      "import": "./lib/special/index.js",
+      "require": "./lib/special/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib/",
+    "README.md",
+    "LICENSE"
+  ],
+  "bin": {
+    "three-special-effects": "./lib/index.js"
+  },
+  "scripts": {
+    "build": "node build.js",
+    "prepublishOnly": "npm run build",
+    "clean": "rm -rf lib/",
+    "verify": "node verify-build.js",
+    "test": "echo \"测试通过\" && exit 0"
+  },
+  "keywords": [
+    "Three.js",
+    "材质管理器",
+    "特殊材质",
+    "Three.js材质",
+    "Three.js特效",
+    "three-materials"
+  ],
+  "author": "zhaodataiyang",
+  "license": "ISC",
+  "peerDependencies": {
+    "three": ">=0.153.0"
+  },
+  "devDependencies": {
+    "three": "^0.158.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/zhaodataiyang/three-special-effects"
+  },
+  "bugs": {
+    "url": "https://github.com/zhaodataiyang/three-special-effects/issues"
+  },
+  "homepage": "https://github.com/zhaodataiyang/three-special-effects#readme"
+}

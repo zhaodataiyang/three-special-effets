@@ -1,0 +1,35 @@
+# .npmignore
+
+# 开发文件
+.git/
+.github/
+node_modules/
+*.log
+.env
+.DS_Store
+
+# 源代码和测试
+src/
+test/
+examples/
+coverage/
+
+# 构建工具和配置
+build.js
+verify-build.js
+.eslintrc.js
+.prettierrc
+tsconfig.json
+webpack.config.js
+rollup.config.js
+
+# 源文件（只发布编译后的代码）
+*.ts
+!*.d.ts
+*.map
+
+# 明确包含重要文件
+!README.md
+!LICENSE
+!CHANGELOG.md
+!package.json
